@@ -1,6 +1,6 @@
-##leakage##
+##leakage
 
-####[LightSim : A leakage Aware Ultrafast Temperature Simulator](http://www.cse.iitd.ac.in/~srsarangi/files/papers/lightsim.pdf) *2014ASPDAC* ####
+####[LightSim : A leakage Aware Ultrafast Temperature Simulator](http://www.cse.iitd.ac.in/~srsarangi/files/papers/lightsim.pdf) *2014ASPDAC* 
 	
 > Also Refer to [Slides](http://www.aspdac.com/aspdac2014/technical_program/pdf/9C-3.pdf)
 
@@ -56,7 +56,7 @@
 	* [Green's function for thermal simulation[18]](http://www.ee.umn.edu/users/sachin/conf/iccad05yz.pdf)
 
 
-####A Fast Leakage Aware 3D Thermal Simulator ####
+####A Fast Leakage Aware 3D Thermal Simulator
 
 + Idea
 	* propose two 3D temperature simulations, 3DSimF and 3DSim 
@@ -107,9 +107,9 @@
 	* [Also Green's Function[19]](http://www.ee.umn.edu/users/sachin/conf/iccad05yz.pdf)
 	* [5]*Differentiating the roles of ir measurement and simulation for power and temperature-aware design*
 
-## Thermal ##
+## Thermal
 
-####Power Blurring: Fast Static and Transient Thermal Analysis Method for *Packaged* Integrated Circuits and Power Devices  *2014TVLSI* ####
+####Power Blurring: Fast Static and Transient Thermal Analysis Method for *Packaged* Integrated Circuits and Power Devices  *2014TVLSI*
 
 + Idea
 	* Power Blurring
